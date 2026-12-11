@@ -187,7 +187,17 @@
         "newcraft",
         "codestream",
         "dagger",
-        "doppler"
+        "doppler",
+        "jog",
+        "stasis",
+        "tilion",
+        "routerplus",
+        "graphide",
+        "routant",
+        "workers-io",
+        "plek-ai",
+        "lantern-ai",
+        "reific"
       ]
     },
     {
@@ -291,7 +301,16 @@
         "flinto",
         "alpaca",
         "middesk",
-        "kalshi"
+        "kalshi",
+        "sintropix",
+        "kairos-health",
+        "redoubt-insurance",
+        "elithia",
+        "hesper-ai",
+        "ignition-benefits",
+        "ample-computer",
+        "anyalpha",
+        "collar"
       ]
     },
     {
@@ -398,7 +417,12 @@
         "clear-genetics",
         "modern-health",
         "evry-health",
-        "onederful"
+        "onederful",
+        "canos",
+        "biodelivera",
+        "sutrix",
+        "altair-health",
+        "nxtcure-labs"
       ]
     },
     {
@@ -590,7 +614,16 @@
         "youteam",
         "lawyaw",
         "numero",
-        "postscript"
+        "postscript",
+        "linklane",
+        "championeffect",
+        "mnemonic-labs",
+        "fleety",
+        "oro-ai",
+        "quivly-ai",
+        "repovive",
+        "asakana",
+        "sentient-os"
       ]
     },
     {
@@ -804,7 +837,10 @@
         "versori",
         "papa",
         "legacy",
-        "refine"
+        "refine",
+        "yam",
+        "reconero",
+        "audora"
       ]
     },
     {
@@ -843,7 +879,29 @@
         "flux-auto",
         "industrial-next",
         "proxy",
-        "artifact"
+        "artifact",
+        "vibe-robotics",
+        "spita-labs",
+        "lucebox",
+        "mantle-machines",
+        "super-powers-mobility-spm",
+        "ratlog",
+        "nutation-research",
+        "contour",
+        "the-subvocal-company",
+        "perit-ai",
+        "ailit",
+        "avout",
+        "verno",
+        "orca-aerospace",
+        "streamline-systems",
+        "invertix",
+        "talos",
+        "faraday",
+        "saccade",
+        "bayworks",
+        "fire-wallet",
+        "rodeo-robotics"
       ]
     },
     {
@@ -881,7 +939,9 @@
         "taxproper",
         "obie",
         "latchel",
-        "zerodown"
+        "zerodown",
+        "habu",
+        "tire-swing"
       ]
     },
     {
@@ -980,7 +1040,8 @@
         "care-weather",
         "stralis-aircraft",
         "recidiviz",
-        "wavy"
+        "wavy",
+        "0-security"
       ]
     },
     {
